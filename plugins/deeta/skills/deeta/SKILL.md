@@ -50,8 +50,6 @@ It can't delete a person, a tag, a group, a deet set or a relationship, change a
 4. Then tell the user, in one line, how to import it: in Deeta, **Settings → My Data → Import Data → Import & Merge…**, choose the file, check the preview, and confirm.
 5. If the import fails, Deeta offers **Save error report**. Ask the user for that report and fix exactly the rows it lists.
 
-For whoever maintains this skill: `tests/run_tests.py` runs `scripts/check_deeta.py` on a set of test files and compares each exit code with the expected one. The tests are kept with the skill's source, not in this download.
-
 ## Format rules
 
 These rules are Deeta's generation kit (https://docs.deeta.app/deeta-file-standard/deeta-import-v1.kit.md). Where its OUTPUT rule says to return only the JSON file, also follow "Your output" above. When the rules split one request into two files, file 2 may copy a parent deet's value from the export even if file 1 changed it: Deeta matches deets by their place and key, not by value, so this does no harm.
