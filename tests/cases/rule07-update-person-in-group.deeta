@@ -1,0 +1,1 @@
+{"format": "deeta-data-export-v2", "formatVersion": "1.10", "contacts": [{"id": "3f2b8c1e-5a7d-4e9b-8c21-0a4d6f7b9e10", "importType": "update"}], "groups": [{"id": "new:g", "name": "G"}], "group_members": {"new:g": ["3f2b8c1e-5a7d-4e9b-8c21-0a4d6f7b9e10"]}}

@@ -1,0 +1,157 @@
+{
+  "format": "deeta-data-export-v2",
+  "formatVersion": "1.10",
+  "generator": "example-agent/1.0",
+  "generatedAt": "2026-10-13T12:00:00Z",
+  "contacts": [
+    {
+      "id": "3f2b8c1e-5a7d-4e9b-8c21-0a4d6f7b9e10",
+      "importType": "update",
+      "phoneNumbers": [
+        {
+          "label": "mobile",
+          "value": "+44 7700 900456"
+        }
+      ]
+    },
+    {
+      "id": "9d4e1f70-2b3c-4a5d-9e6f-1b2c3d4e5f60",
+      "importType": "overwrite"
+    },
+    {
+      "id": "c7a1e2d3-4b5c-4d6e-8f70-a1b2c3d4e5f6",
+      "importType": "additive",
+      "emailAddresses": [
+        {
+          "label": "work",
+          "value": "priya.patel@example.org"
+        }
+      ]
+    },
+    {
+      "id": "new:lena",
+      "contactType": "person",
+      "firstName": "Lena",
+      "lastName": "Fischer",
+      "organization": "Example Studio",
+      "emailAddresses": [
+        {
+          "label": "work",
+          "value": "lena@example.org"
+        }
+      ],
+      "birthday": {
+        "month": 3,
+        "day": 14
+      }
+    }
+  ],
+  "deets": [
+    {
+      "id": "new:maya-coffee",
+      "contactId": "3f2b8c1e-5a7d-4e9b-8c21-0a4d6f7b9e10",
+      "key": "Coffee order",
+      "value": "Oat flat white",
+      "parentDeetId": null
+    },
+    {
+      "id": "new:jonas-gym",
+      "contactId": "9d4e1f70-2b3c-4a5d-9e6f-1b2c3d4e5f60",
+      "key": "Gym",
+      "value": "Riverside Climbing",
+      "parentDeetId": null
+    },
+    {
+      "id": "new:jonas-kids",
+      "contactId": "9d4e1f70-2b3c-4a5d-9e6f-1b2c3d4e5f60",
+      "key": "Kids",
+      "value": "Two",
+      "parentDeetId": null
+    },
+    {
+      "id": "new:jonas-kid1",
+      "contactId": "9d4e1f70-2b3c-4a5d-9e6f-1b2c3d4e5f60",
+      "key": "Mila",
+      "value": "Born 2021",
+      "parentDeetId": "new:jonas-kids"
+    },
+    {
+      "id": "new:priya-wine",
+      "contactId": "c7a1e2d3-4b5c-4d6e-8f70-a1b2c3d4e5f6",
+      "key": "Favorite wine",
+      "value": "Malbec",
+      "parentDeetId": null
+    },
+    {
+      "id": "new:priya-uni",
+      "contactId": "c7a1e2d3-4b5c-4d6e-8f70-a1b2c3d4e5f6",
+      "key": "Alma mater",
+      "value": "UCL",
+      "parentDeetId": null
+    },
+    {
+      "id": "new:lena-met",
+      "contactId": "new:lena",
+      "key": "Met at",
+      "value": "Design conference, Berlin",
+      "parentDeetId": null
+    }
+  ],
+  "tags": [
+    {
+      "id": "new:climbing",
+      "name": "climbing"
+    }
+  ],
+  "contact_tag_ids": {
+    "9d4e1f70-2b3c-4a5d-9e6f-1b2c3d4e5f60": [
+      "new:climbing"
+    ],
+    "new:lena": [
+      "new:climbing"
+    ]
+  },
+  "groups": [
+    {
+      "id": "new:work",
+      "name": "Work",
+      "parentGroupId": null
+    }
+  ],
+  "group_members": {
+    "new:work": [
+      "c7a1e2d3-4b5c-4d6e-8f70-a1b2c3d4e5f6",
+      "new:lena"
+    ]
+  },
+  "self_profile": {
+    "importType": "additive"
+  },
+  "self_deets": [
+    {
+      "id": "new:me-diet",
+      "key": "Diet",
+      "value": "Vegetarian",
+      "parentDeetId": null,
+      "visibility": "ask"
+    }
+  ],
+  "deet_sets": [
+    {
+      "id": "new:dinner",
+      "name": "Dinner guests",
+      "description": "What a host should know",
+      "liveSyncDefault": "ask",
+      "memberSelfDeetIds": [
+        "new:me-diet"
+      ]
+    },
+    {
+      "id": "5e6f7a8b-9c0d-4e1f-a2b3-c4d5e6f7a8b9",
+      "importType": "additive",
+      "memberSelfDeetIds": [
+        "new:me-diet"
+      ]
+    }
+  ]
+}

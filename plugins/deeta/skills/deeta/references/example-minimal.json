@@ -1,0 +1,20 @@
+{
+  "format": "deeta-data-export-v2",
+  "formatVersion": "1.10",
+  "generator": "example-agent/1.0",
+  "generatedAt": "2026-10-13T12:00:00Z",
+  "contacts": [
+    {
+      "id": "new",
+      "contactType": "person",
+      "firstName": "Sam",
+      "lastName": "Okafor",
+      "phoneNumbers": [
+        {
+          "label": "mobile",
+          "value": "+44 7700 900111"
+        }
+      ]
+    }
+  ]
+}

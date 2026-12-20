@@ -1,0 +1,1 @@
+{"format": "deeta-data-export-v2", "formatVersion": "1.10", "contacts": [{"id": "new:sam", "contactType": "person", "firstName": "Sam", "phoneNumbers": [{"label": "mobile", "value": "+44 7700 900111"}, {"label": "mobile", "value": "+44 7700 900222"}]}]}

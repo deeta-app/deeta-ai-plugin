@@ -1,0 +1,15 @@
+{
+  "name": "deeta-ai",
+  "owner": {
+    "name": "Deeta LLC",
+    "url": "https://deeta.app"
+  },
+  "description": "The Deeta plugin for Claude.",
+  "plugins": [
+    {
+      "name": "deeta",
+      "source": "./plugins/deeta",
+      "description": "Writes .deeta files that add, correct or replace people, deets, dates, tags, groups and relationships in Deeta. Use for anything to put into Deeta, or a Deeta error report."
+    }
+  ]
+}

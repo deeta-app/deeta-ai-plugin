@@ -1,0 +1,1 @@
+{"format": "deeta-data-export-v2", "formatVersion": "1.10", "contacts": [{"id": "new:sam", "contactType": "person", "firstName": "Sam"}], "deets": [{"id": "new:office", "relationshipId": "2e3f4a5b-6c7d-4e8f-9a0b-1c2d3e4f5a6b", "key": "Office", "value": "Munich", "parentDeetId": null}]}
